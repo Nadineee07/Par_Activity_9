@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-05-04T00:36:41.727352",
+        "city": "pasig",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f60b0cec951ce55"
+    },
+    {
+        "timestamp": "2026-05-04T00:42:03.438774",
+        "city": "manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f60b8a979f0fd78"
+    },
+    {
+        "timestamp": "2026-05-04T00:51:13.048358",
+        "city": "manila",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f60c6147b2af881"
+    }
+]
